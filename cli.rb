@@ -5,21 +5,21 @@
 class Cli < Formula
   desc "Declarative API & integration testing. Write YAML, run against real services."
   homepage "https://about.chiperka.com"
-  version "1.9.4"
+  version "1.10.0"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/chiperka/cli/releases/download/1.9.4/cli_1.9.4_darwin_amd64.tar.gz"
-      sha256 "2cab0b255dd1678709970aa2855c58d9137c00d32b01c37b24f843f78690ee0a"
+      url "https://github.com/chiperka/cli/releases/download/1.10.0/cli_1.10.0_darwin_amd64.tar.gz"
+      sha256 "dfd67cbc9b86a4152ea46af62d82789d90a347bdd20f6442f0b5370b84da902a"
 
       define_method(:install) do
         bin.install "chiperka"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/chiperka/cli/releases/download/1.9.4/cli_1.9.4_darwin_arm64.tar.gz"
-      sha256 "8309d8945662a54ee31fb986a4ed1e5b34590ea7fd68e1d0ddf4690734a35031"
+      url "https://github.com/chiperka/cli/releases/download/1.10.0/cli_1.10.0_darwin_arm64.tar.gz"
+      sha256 "f07fd83a2ea9e6a2793c61fbe92db116c8b28384636af98ae450adaedff9d6db"
 
       define_method(:install) do
         bin.install "chiperka"
@@ -29,15 +29,15 @@ class Cli < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/chiperka/cli/releases/download/1.9.4/cli_1.9.4_linux_amd64.tar.gz"
-      sha256 "f7dba8f36dfea34f5c57029bc681d0f18689fe5582195dd0ec511207303c7d37"
+      url "https://github.com/chiperka/cli/releases/download/1.10.0/cli_1.10.0_linux_amd64.tar.gz"
+      sha256 "5059cd859b653fd02bb11ef70694c0e03601425572ffbc535c2ab90fd4e7f405"
       define_method(:install) do
         bin.install "chiperka"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/chiperka/cli/releases/download/1.9.4/cli_1.9.4_linux_arm64.tar.gz"
-      sha256 "457693d3bc954f0c804c1a523467bef5bdff6c2fe77bd58905d87128b0097980"
+      url "https://github.com/chiperka/cli/releases/download/1.10.0/cli_1.10.0_linux_arm64.tar.gz"
+      sha256 "0e477220678409a00d5114715b2135a5b48d4a1aa742fdcba23b0210039f80c7"
       define_method(:install) do
         bin.install "chiperka"
       end
